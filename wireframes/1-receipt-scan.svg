@@ -1,0 +1,85 @@
+<svg width="390" height="844" viewBox="0 0 390 844" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="cam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#11241C"/>
+      <stop offset="1" stop-color="#1B4D3E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Phone frame -->
+  <rect x="0" y="0" width="390" height="844" rx="40" fill="#11241C"/>
+  <rect x="6" y="6" width="378" height="832" rx="34" fill="url(#cam)"/>
+
+  <!-- Status bar -->
+  <text x="28" y="38" fill="#FFFFFF" font-size="13" font-weight="700">9:41</text>
+  <rect x="332" y="27" width="22" height="11" rx="2" fill="none" stroke="#FFFFFF" stroke-width="1.2"/>
+  <rect x="334" y="29" width="15" height="7" rx="1" fill="#FFFFFF"/>
+  <circle cx="312" cy="33" r="2.4" fill="#FFFFFF"/><circle cx="304" cy="33" r="2.4" fill="#FFFFFF"/><circle cx="296" cy="33" r="2.4" fill="#FFFFFF"/>
+
+  <!-- Header -->
+  <text x="28" y="80" fill="#FFFFFF" font-size="22" font-weight="700">Scan receipt</text>
+  <circle cx="356" cy="73" r="15" fill="#ffffff" opacity="0.12"/>
+  <text x="356" y="78" fill="#FFFFFF" font-size="16" text-anchor="middle">✕</text>
+
+  <!-- Step indicator -->
+  <rect x="28" y="98" width="80" height="6" rx="3" fill="#7FD1A8"/>
+  <rect x="114" y="98" width="80" height="6" rx="3" fill="#ffffff" opacity="0.25"/>
+  <rect x="200" y="98" width="80" height="6" rx="3" fill="#ffffff" opacity="0.25"/>
+  <text x="28" y="126" fill="#BFE9D4" font-size="12" font-weight="600">STEP 1 OF 3 · CAPTURE</text>
+
+  <!-- Camera viewport -->
+  <rect x="28" y="142" width="334" height="470" rx="18" fill="#0B1813" stroke="#2E6B53" stroke-width="1.5"/>
+
+  <!-- Receipt being detected -->
+  <g transform="translate(112,182)">
+    <rect x="0" y="0" width="166" height="392" rx="6" fill="#F7F6F1" transform="rotate(-3 83 196)"/>
+    <g transform="rotate(-3 83 196)" fill="#7A8A82">
+      <text x="83" y="34" font-size="13" font-weight="700" fill="#3A463F" text-anchor="middle">FRESH MART</text>
+      <rect x="18" y="58" width="86" height="6" rx="3"/><rect x="120" y="58" width="28" height="6" rx="3"/>
+      <rect x="18" y="80" width="74" height="6" rx="3"/><rect x="120" y="80" width="28" height="6" rx="3"/>
+      <rect x="18" y="102" width="92" height="6" rx="3"/><rect x="120" y="102" width="28" height="6" rx="3"/>
+      <rect x="18" y="124" width="64" height="6" rx="3"/><rect x="120" y="124" width="28" height="6" rx="3"/>
+      <rect x="18" y="146" width="80" height="6" rx="3"/><rect x="120" y="146" width="28" height="6" rx="3"/>
+      <rect x="18" y="168" width="70" height="6" rx="3"/><rect x="120" y="168" width="28" height="6" rx="3"/>
+      <line x1="18" y1="196" x2="148" y2="196" stroke="#C9D2CC" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <rect x="18" y="210" width="50" height="8" rx="3" fill="#3A463F"/><rect x="112" y="210" width="36" height="8" rx="3" fill="#3A463F"/>
+    </g>
+  </g>
+
+  <!-- Corner brackets (alignment guide) -->
+  <g stroke="#7FD1A8" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M64 196 v-22 h22"/>
+    <path d="M326 196 v-22 h-22"/>
+    <path d="M64 558 v22 h22"/>
+    <path d="M326 558 v22 h-22"/>
+  </g>
+  <!-- Scan line -->
+  <rect x="64" y="372" width="262" height="2" fill="#7FD1A8" opacity="0.9"/>
+
+  <!-- Live status pill -->
+  <rect x="118" y="160" width="154" height="26" rx="13" fill="#0B1813" opacity="0.8"/>
+  <circle cx="138" cy="173" r="4" fill="#7FD1A8"/>
+  <text x="150" y="177" fill="#BFE9D4" font-size="11" font-weight="600">Receipt detected · hold steady</text>
+
+  <!-- Hint -->
+  <text x="195" y="640" fill="#DCEDE4" font-size="13" text-anchor="middle">Position the whole receipt inside the frame.</text>
+  <text x="195" y="660" fill="#8FB5A4" font-size="11.5" text-anchor="middle">We capture automatically — no typing needed.</text>
+
+  <!-- Controls -->
+  <g transform="translate(0,712)">
+    <!-- gallery import -->
+    <rect x="40" y="0" width="48" height="48" rx="12" fill="#ffffff" opacity="0.12"/>
+    <g transform="translate(54.00,14.00) scale(0.0391)"><path d="M0 96C0 60.7 28.7 32 64 32l384 0c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96zM323.8 202.5c-4.5-6.6-11.9-10.5-19.8-10.5s-15.4 3.9-19.8 10.5l-87 127.6L170.7 297c-4.6-5.7-11.5-9-18.7-9s-14.2 3.3-18.7 9l-64 80c-5.8 7.2-6.9 17.1-2.9 25.4s12.4 13.6 21.6 13.6l96 0 32 0 208 0c8.9 0 17.1-4.9 21.2-12.8s3.6-17.4-1.4-24.7l-120-176zM112 192a48 48 0 1 0 0-96 48 48 0 1 0 0 96z" fill="#FFFFFF"/></g>
+    <!-- capture -->
+    <circle cx="195" cy="24" r="36" fill="#ffffff" opacity="0.2"/>
+    <circle cx="195" cy="24" r="28" fill="#7FD1A8"/>
+    <circle cx="195" cy="24" r="20" fill="#FFFFFF"/>
+    <!-- flash -->
+    <rect x="302" y="0" width="48" height="48" rx="12" fill="#ffffff" opacity="0.12"/>
+    <g transform="translate(318.13,16.00) scale(0.0352)"><path d="M349.4 44.6c5.9-13.7 1.5-29.7-10.6-38.5s-28.6-8-39.9 1.8l-256 224c-10 8.8-13.6 22.9-8.9 35.3S50.7 288 64 288l111.5 0L98.6 467.4c-5.9 13.7-1.5 29.7 10.6 38.5s28.6 8 39.9-1.8l256-224c10-8.8 13.6-22.9 8.9-35.3s-16.6-20.7-30-20.7l-111.5 0L349.4 44.6z" fill="#FFFFFF"/></g>
+  </g>
+
+  <!-- Import digital receipt link -->
+  <rect x="80" y="786" width="230" height="34" rx="17" fill="#ffffff" opacity="0.10"/>
+  <g transform="translate(90.00,797.00) scale(0.0234)"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z" fill="#BFE9D4"/></g><text x="204" y="808" fill="#BFE9D4" font-size="11.5" font-weight="600" text-anchor="middle">Import digital receipt (email / PDF)</text>
+</svg>
